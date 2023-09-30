@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+		<title>First Week Presentation</title>
+
+		<link rel="stylesheet" href="css/reveal.css">
+		<link rel="stylesheet" href="css/theme/luc.css">
+
+		<!-- Theme used for syntax highlighting of code -->
+		<link rel="stylesheet" href="lib/css/zenburn.css">
+
+		<!-- Printing and PDF exports -->
+		<script>
+			var link = document.createElement( 'link' );
+			link.rel = 'stylesheet';
+			link.type = 'text/css';
+			link.href = window.location.search.match( /print-pdf/gi ) ? 'css/print/pdf.css' : 'css/print/paper.css';
+			document.getElementsByTagName( 'head' )[0].appendChild( link );
+		</script>
+		<link rel="preconnect" href="https://fonts.gstatic.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com">
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100;800&display=swap" rel="stylesheet">
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@200&family=Roboto:ital,wght@0,300;1,100&family=Staatliches&display=swap" rel="stylesheet">
+		<style>
+			body{
+				font-family: 'Gabarito' !important;
+			}
+			section  p{
+				font-size: .7em;
+			}
+		</style>
+	</head>
+	<body>
+		<div class="reveal">
+			<div class="slides">
+				<section data-background="#f8f8f8">
+				    <h2 style=" color: #000;">Workshop:  Introduction to JSON</h2>
+					<h3 style=" color: #000; font-weight: 100; font-size: .9em;">Translating text into a structured data exchange format</h3>
+				    <h3 style="color: #000; font-weight: 200;"></h3>
+				    <h3 style="color: #000; font-weight: 100; margin-top: 80px;">Instructor: Chris Fulton</h3>
+				    <img src="images/intro/LUC_stacked.png" width="200" style="position: fixed; bottom: 0; margin-left: -15%; margin-bottom: 5%;" alt="LUC logo">
+				</section>
+				<section data-background=""  data-background="#fff" style="top: 0;">
+				    <h2>Agenda</h2>
+
+				    <ul>
+				        <li style="font-size: 70%;">First Hour</li>
+				        <ul>
+				        	<li style="font-size: 50%;">Explaining, Interpreting + Accessing JSON data</li>
+							<li style="font-size: 50%;">Practice Activity</li>	
+							
+				        </ul>
+						<li style="font-size: 40%; list-style-type: none;">[15 min. break]</li>
+				        <li style="font-size: 70%;">Second Hour</li>
+				        <ul>
+				        	<li style="font-size: 50%;">Requesting data from a REST API</li>
+							<li style="font-size: 50%;">Understanding and Visualizing API data using a BI tool</li>	
+							<li style="font-size: 50%;">Q and A</li>
+
+							
+				        </ul>
+				    </ul>
+
+				</section>
+				<section data-background="" data-background-size="contain" data-background="#fff" style="top: 0;">
+				    <h2>Learning Objectives</h2>
+				    <ul>
+				        <li>Name | Program</li>
+				        <li>Discussion Questions (Pick one):</li>
+				        <ul style="font-size: 1em;">
+					      	<li>What technology has yet to be created and why do you think <br> it will be impactful? </li>
+							<li>What technology or software do you use frequently that others <br> may not know about?</li>
+							
+				      	</ul>
+						<blockquote style="font-size: .5em;">A technology is only good as the problem it was created to solve</blockquote>
+				    </ul>
+				</section>
+				<section data-background="" data-background-size="contain" data-background="#fff" style="top: 0;">
+				    <h2>Chris Fulton - Instructor</h2>
+				   
+				    <ul>
+				        <li><b>Part I</b></li>
+				        <ul>
+				        	<li style="font-size: 50%;">Explaining, Interpreting + Accessing JSON data</li>
+							<li style="font-size: 50%;">Chicago Sports and Big Ten fan</li>	
+							
+				        </ul>
+				        <li><b>Experience</b></li>
+				        <ul>
+				        	<li style="font-size: 50%;">making a call to REST API + visualizing data</li>
+							<li style="font-size: 50%;">9 years of consulting work in technology field, primarily focusing on web development and digital presence strategies </li>	
+							<li style="font-size: 50%;">Industry experience centers around working with institutions in integrate Salesforce software.</li>
+
+							
+				        </ul>
+				    </ul>
+				</section>
+
+				<section data-background="#5D0024">
+				    <h2 style="font-size: 2.1em; color: #fff;">Approach + Mindset</h2>
+					<h4> <a href="https://hbr.org/2016/01/what-having-a-growth-mindset-actually-means">Growth Mindset</a>  |   <a href="https://www.ascd.org/el/articles/productive-struggle-is-a-learners-sweet-spot">Productive Struggle</a> </h4>
+					<img src="images/intro/expertise_time.png" width="500" alt="expertise and time chart illustration" /><br />
+				    <q style="font-size: .5em; color: #fff;">An expert is a person who has made all the mistakes that can be made in a very narrow field"  <br> <em>-Niels Bohr</em></q>
+
+				</section>
+
+				<section data-background="" data-background-size="contain" data-background="#fff" style="top: 0;">
+				    <h1>Course Expectations</h1>
+				  
+				    <ul>
+				        <li>Engage + Particpate in class discussion</li>
+				        <li>Practice material 10 - 15min. daily</li>
+						<li>Attend all class sessions - weekly quizzes</li>
+				        <li>Complete weekly assigned readings found in course schedule</li>
+						<li>Seek help when needed</li>
+				        <li>Have Fun!!</li>
+				    </ul>
+				</section>
+
+				<section data-background="" data-background-size="contain" data-background="#fff" style="top: 0;">
+					<h1>Communication Modes</h1>
+					
+					<div id="flexcontain">
+						<div class="box_two" style=" margin: 10px;">
+							<ul>	
+								<li style="font-size: 70%;">Via Email - Check often</li>
+								<li style="font-size: 70%;">Via Microsoft Teams - Please Download on mobile device!!</li>
+								<li style="font-size: 70%;">Through Course Site Discussion Board </li>
+							</ul>
+						</div>
+						<div class="box_two" style="font-size: 22px;">
+							<img src="images/intro/microsoft-teams-logo.png" width="190" alt="microsoft teams app picture">
+							<img src="images/intro/outlook_icon.png" width="140" alt="microsoft outlook icon app">
+						</div>
+					</div>
+				</section>
+				<section data-background="#eee" data-background-size="contain" data-background="#fff" style="top: 0; text-align: left;">
+					<h2>Practice Quiz Qestion</h2>
+					
+				     <p>According to the late work policy if needed, how many days are you permitted to have beyond the due date:</p>
+				     <input type="radio" id="age1" name="score" value="30">
+				     <label for="score1">A) 5</label><br>
+				     <input type="radio" id="age2" name="score" value="60">
+				     <label for="score2">B) As many as you need</label><br>  
+				     <input type="radio" id="age3" name="score" value="100">
+				     <label for="score3">C) 2</label><br>
+					 <input type="radio" id="age3" name="score" value="100">
+				     <label for="score4">D) You must submit work by due date</label><br><br>
+				  
+				</section>
+				<section data-background="" data-background-size="contain" data-background="#fff" style="top: 0;">
+					<h1>Questions?</h1>
+				</section>
+
+			</div>
+		</div>
+
+		<script src="lib/js/head.min.js"></script>
+		<script src="js/reveal.js"></script>
+
+		<script>
+			// More info about config & dependencies:
+			// - https://github.com/hakimel/reveal.js#configuration
+			// - https://github.com/hakimel/reveal.js#dependencies
+			Reveal.initialize({
+				dependencies: [
+					{ src: 'plugin/markdown/marked.js' },
+					{ src: 'plugin/markdown/markdown.js' },
+					{ src: 'plugin/notes/notes.js', async: true },
+					{ src: 'plugin/highlight/highlight.js', async: true, callback: function() { hljs.initHighlightingOnLoad(); } }
+				]
+			});
+		</script>
+	</body>
+</html>
