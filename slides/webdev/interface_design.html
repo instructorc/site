@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="An interactive introduction to accessible, usable, and effective interface design.">
+	<meta name="author" content="C. Fulton">
+	<title>Interface Design: Accessibility, Usability &amp; Great Design</title>
+	<link rel="stylesheet" href="css/reveal.css">
+	<link rel="stylesheet" href="css/theme/black.css" id="theme">
+	<style>
+		.reveal {
+			font-family: Arial, Helvetica, sans-serif;
+			font-size: 30px;
+		}
+		.reveal h1, .reveal h2, .reveal h3 {
+			color: #8bd3ff;
+			text-transform: none;
+		}
+		.reveal h1 { font-size: 2.1em; }
+		.reveal h2 { font-size: 1.45em; }
+		.reveal h3 { font-size: 1em; }
+		.reveal a { color: #9cddff; }
+		.reveal a:focus-visible, .reveal button:focus-visible {
+			outline: 4px solid #ffd166;
+			outline-offset: 4px;
+		}
+		.reveal .eyebrow {
+			color: #ffd166;
+			font-size: .55em;
+			font-weight: 700;
+			letter-spacing: .12em;
+			text-transform: uppercase;
+		}
+		.reveal .lede {
+			color: #e5edf5;
+			font-size: .85em;
+			line-height: 1.4;
+		}
+		.reveal .grid {
+			display: grid;
+			gap: 16px;
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+			margin: 20px auto;
+			max-width: 1000px;
+		}
+		.reveal .grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+		.reveal .card {
+			background: #182b3a;
+			border: 1px solid #496276;
+			border-radius: 12px;
+			padding: 18px 20px;
+			text-align: left;
+		}
+		.reveal .card h3 { margin: 0 0 8px; }
+		.reveal .card p, .reveal .card li {
+			font-size: .62em;
+			line-height: 1.35;
+		}
+		.reveal .card p:last-child { margin-bottom: 0; }
+		.reveal .compact {
+			font-size: .62em;
+			line-height: 1.35;
+			margin: 12px auto;
+			max-width: 1000px;
+		}
+		.reveal .pill {
+			border: 1px solid #668299;
+			border-radius: 999px;
+			color: #e5edf5;
+			display: inline-block;
+			font-size: .56em;
+			margin: 4px;
+			padding: 6px 12px;
+		}
+		.reveal .diagram {
+			align-items: center;
+			display: flex;
+			gap: 14px;
+			justify-content: center;
+			margin: 22px auto;
+			max-width: 1000px;
+		}
+		.reveal .diagram-step {
+			background: #182b3a;
+			border: 2px solid #668299;
+			border-radius: 12px;
+			font-size: .63em;
+			line-height: 1.3;
+			padding: 16px;
+			width: 22%;
+		}
+		.reveal .arrow { color: #ffd166; font-size: 1.2em; }
+		.reveal .contrast-samples {
+			display: flex;
+			gap: 12px;
+			justify-content: center;
+			margin: 24px auto 10px;
+		}
+		.reveal .swatch {
+			border: 1px solid #8da1b2;
+			border-radius: 8px;
+			font-size: .62em;
+			font-weight: 700;
+			padding: 22px 15px;
+			width: 28%;
+		}
+		.reveal .mockup {
+			background: #f7fafc;
+			border: 3px solid #526879;
+			border-radius: 14px;
+			color: #182b3a;
+			font-size: .5em;
+			margin: 12px auto;
+			max-width: 420px;
+			min-height: 215px;
+			padding: 18px;
+			text-align: left;
+		}
+		.reveal .mockup .bar { background: #d6e1e9; border-radius: 4px; height: 14px; margin: 10px 0; }
+		.reveal .mockup .bar.short { width: 42%; }
+		.reveal .mockup .bar.medium { width: 70%; }
+		.reveal .mockup .cta {
+			background: #075985;
+			border-radius: 5px;
+			color: #fff;
+			display: inline-block;
+			margin-top: 10px;
+			padding: 10px 18px;
+		}
+		.reveal .bad-mockup { background: #e6e8eb; color: #84878a; }
+		.reveal .bad-mockup .cta { background: #b6b9bc; color: #e8e8e8; }
+		.reveal .activity {
+			background: #172635;
+			border: 2px solid #526879;
+			border-radius: 14px;
+			margin: 16px auto;
+			max-width: 940px;
+			padding: 18px 24px;
+			text-align: left;
+		}
+		.reveal .activity p { font-size: .7em; line-height: 1.4; }
+		.reveal .choices {
+			display: grid;
+			gap: 10px;
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+		}
+		.reveal .choices button {
+			background: #263d50;
+			border: 2px solid #7890a3;
+			border-radius: 8px;
+			color: #fff;
+			cursor: pointer;
+			font: inherit;
+			font-size: .58em;
+			line-height: 1.3;
+			min-height: 58px;
+			padding: 10px 14px;
+			text-align: left;
+		}
+		.reveal .choices button:hover, .reveal .choices button[aria-pressed="true"] {
+			background: #315774;
+			border-color: #ffd166;
+		}
+		.reveal .answer-feedback {
+			color: #e5edf5;
+			font-size: .58em !important;
+			min-height: 1.5em;
+		}
+		.reveal .answer-feedback.is-correct { color: #9be7b1; }
+		.reveal .answer-feedback.is-incorrect { color: #ffd166; }
+		.reveal .source {
+			font-size: .48em;
+			line-height: 1.5;
+		}
+		.reveal .source li { margin-bottom: 5px; }
+		@media (max-width: 700px) {
+			.reveal .grid, .reveal .grid.three, .reveal .choices { grid-template-columns: 1fr; }
+			.reveal .diagram { flex-wrap: wrap; }
+			.reveal .diagram-step { width: 38%; }
+			.reveal .swatch { padding: 14px 8px; }
+		}
+	</style>
+</head>
+<body>
+	<div class="reveal">
+		<div class="slides">
+			<section>
+				<p class="eyebrow">Design for people</p>
+				<h1>Interface Design</h1>
+				<p class="lede">Accessibility <span aria-hidden="true">·</span> Usability <span aria-hidden="true">·</span> Great design</p>
+				<p><small>Instructor: C. Fulton</small></p>
+			</section>
+
+			<section>
+				<p class="eyebrow">Today</p>
+				<h2>Three lenses. One experience.</h2>
+				<div class="grid three">
+					<div class="card"><h3>01 · Access</h3><p>Build for different abilities, devices, and ways of interacting.</p></div>
+					<div class="card"><h3>02 · Usability</h3><p>Use Nielsen's heuristics to spot friction and help people recover.</p></div>
+					<div class="card"><h3>03 · Design</h3><p>Make interfaces clear, consistent, focused, and useful.</p></div>
+				</div>
+				<p class="compact">By the end, you will be able to evaluate an interface, explain a design issue, and suggest a practical improvement.</p>
+			</section>
+
+			<section data-background="#123047">
+				<p class="eyebrow">Section 01</p>
+				<h1>Design for access</h1>
+				<p class="lede">Accessibility is part of the design—not a final patch.</p>
+				<p><span class="pill">WCAG</span><span class="pill">Color</span><span class="pill">Semantic HTML &amp; ARIA</span><span class="pill">Section 508</span></p>
+			</section>
+
+			<section>
+				<p class="eyebrow">Accessibility foundation</p>
+				<h2>Think POUR</h2>
+				<div class="grid">
+					<div class="card"><h3>Perceivable</h3><p>Information is available in ways people can sense: text alternatives, captions, sufficient contrast.</p></div>
+					<div class="card"><h3>Operable</h3><p>Controls work with keyboard, touch, and assistive technology; focus is visible.</p></div>
+					<div class="card"><h3>Understandable</h3><p>Language, navigation, and behavior are predictable and clear.</p></div>
+					<div class="card"><h3>Robust</h3><p>Use valid, semantic markup that works reliably with browsers and assistive technology.</p></div>
+				</div>
+				<p class="compact">WCAG organizes testable success criteria around these four principles.</p>
+			</section>
+
+			<section>
+				<p class="eyebrow">Standards</p>
+				<h2>Guidelines become design decisions</h2>
+				<div class="grid">
+					<div class="card">
+						<h3>WCAG 2.2</h3>
+						<p>Web Content Accessibility Guidelines provide technology-neutral success criteria at levels A, AA, and AAA.</p>
+						<p><strong>Common target:</strong> conform to applicable Level A and AA criteria.</p>
+					</div>
+					<div class="card">
+						<h3>Section 508</h3>
+						<p>U.S. federal law requires federal agencies' information and communication technology (ICT) to be accessible.</p>
+						<p>Revised Section 508 Standards incorporate WCAG 2.0 Level A and AA for covered web content and software.</p>
+					</div>
+				</div>
+				<p class="compact">A standard gives us criteria; testing with people and assistive technology shows how the experience works in practice.</p>
+			</section>
+
+			<section>
+				<p class="eyebrow">Color and contrast</p>
+				<h2>Color carries meaning—but never alone</h2>
+				<div class="contrast-samples" role="group" aria-label="Examples of text contrast on a white background">
+					<div class="swatch" style="background:#fff;color:#182b3a">Readable text<br><small>Dark on light</small></div>
+					<div class="swatch" style="background:#fff;color:#767676">Muted text<br><small>Still check the ratio</small></div>
+					<div class="swatch" style="background:#fff;color:#b8b8b8">Faint text<br><small>Hard to distinguish</small></div>
+				</div>
+				<div class="grid three">
+					<div class="card"><h3>Text</h3><p>WCAG AA: at least 4.5:1 for normal text; 3:1 for large text.</p></div>
+					<div class="card"><h3>UI and graphics</h3><p>Meaningful controls and graphical objects generally need 3:1 contrast against adjacent colors.</p></div>
+					<div class="card"><h3>Don't rely on hue</h3><p>Pair color with a label, icon, pattern, or other visible cue.</p></div>
+				</div>
+				<p class="compact">Ratios shown are requirements, not a substitute for checking each foreground/background pair with a contrast tool.</p>
+			</section>
+
+			<section>
+				<p class="eyebrow">Semantics and ARIA</p>
+				<h2>Use the right element first</h2>
+				<div class="diagram" role="img" aria-label="A button is announced and operated as a button when built with the native button element">
+					<div class="diagram-step"><strong>&lt;button&gt;</strong><br>Native meaning + keyboard behavior</div>
+					<div class="arrow" aria-hidden="true">→</div>
+					<div class="diagram-step">Browser exposes the control to assistive technology</div>
+					<div class="arrow" aria-hidden="true">→</div>
+					<div class="diagram-step">People can find, understand, and activate it</div>
+				</div>
+				<div class="grid">
+					<div class="card"><h3>Prefer native HTML</h3><p>Use headings, labels, links, buttons, lists, and landmarks for their built-in semantics and behavior.</p></div>
+					<div class="card"><h3>ARIA fills real gaps</h3><p>Roles, names, and states can clarify custom widgets—but ARIA does not add keyboard behavior or fix poor structure.</p></div>
+				</div>
+				<p class="compact"><strong>Rule of thumb:</strong> If a native element does the job, use it before adding an ARIA role.</p>
+			</section>
+
+			<section>
+				<p class="eyebrow">Try it · Access</p>
+				<h2>Make the saved state accessible</h2>
+				<div class="activity">
+					<p>A form turns its save icon green after saving. There is no text, and a screen reader gets no update. Which change best communicates the result?</p>
+					<div class="choices" role="group" aria-label="Choose the best accessible saved-state design">
+						<button type="button" class="answer-choice" data-correct="false" data-feedback="Not quite. Color alone is not perceivable for everyone, and the change is not announced.">Keep the green icon; users will notice it.</button>
+						<button type="button" class="answer-choice" data-correct="true" data-feedback="Correct. Pair a visible text label with a polite status announcement; a non-urgent save confirmation does not need an alert.">Show “Saved” and announce the update with a status message.</button>
+						<button type="button" class="answer-choice" data-correct="false" data-feedback="Not quite. A tooltip may not appear reliably on touch or keyboard and still may not announce the dynamic update.">Put “Saved” in a hover-only tooltip.</button>
+						<button type="button" class="answer-choice" data-correct="false" data-feedback="Not quite. A color change alone still leaves the state unclear and unannounced.">Change the icon from green to blue.</button>
+					</div>
+					<p class="answer-feedback" role="status" aria-live="polite"></p>
+					<p class="compact">Discuss: What visible text, semantic element, and keyboard behavior would you test?</p>
+				</div>
+			</section>
+
+			<section data-background="#123047">
+				<p class="eyebrow">Section 02</p>
+				<h1>Usability in action</h1>
+				<p class="lede">A useful interface helps people make progress—with confidence and control.</p>
+				<p><span class="pill">Observe</span><span class="pill">Diagnose</span><span class="pill">Improve</span></p>
+			</section>
+
+			<section>
+				<p class="eyebrow">Nielsen's heuristics</p>
+				<h2>Ten checks for a usable interface</h2>
+				<div class="grid">
+					<div class="card"><p><strong>1.</strong> Visibility of system status<br><strong>2.</strong> Match between system and real world<br><strong>3.</strong> User control and freedom<br><strong>4.</strong> Consistency and standards<br><strong>5.</strong> Error prevention</p></div>
+					<div class="card"><p><strong>6.</strong> Recognition rather than recall<br><strong>7.</strong> Flexibility and efficiency of use<br><strong>8.</strong> Aesthetic and minimalist design<br><strong>9.</strong> Help users recognize, diagnose, and recover from errors<br><strong>10.</strong> Help and documentation</p></div>
+				</div>
+				<p class="compact">Heuristics are broad evaluation principles. They help teams find usability issues; they are not a replacement for user research.</p>
+			</section>
+
+			<section>
+				<p class="eyebrow">A useful mental model</p>
+				<h2>Connect a friction point to a principle</h2>
+				<div class="diagram" role="img" aria-label="Observe a user problem, connect it to a heuristic, then propose and test an improvement">
+					<div class="diagram-step"><strong>Observe</strong><br>What is the person trying to do?</div>
+					<div class="arrow" aria-hidden="true">→</div>
+					<div class="diagram-step"><strong>Diagnose</strong><br>Which heuristic explains the friction?</div>
+					<div class="arrow" aria-hidden="true">→</div>
+					<div class="diagram-step"><strong>Improve</strong><br>What is the smallest change to test?</div>
+				</div>
+				<p class="compact">Example: “The page gives no confirmation after checkout” → <strong>visibility of system status</strong> → show a clear confirmation and next step.</p>
+			</section>
+
+			<section>
+				<p class="eyebrow">Try it · Usability</p>
+				<h2>Name the heuristic</h2>
+				<div class="activity">
+					<p>Someone submits a long application and sees a spinner, but no message or progress. They click Submit again because they do not know what is happening.</p>
+					<div class="choices" role="group" aria-label="Choose the heuristic that best fits this scenario">
+						<button type="button" class="answer-choice" data-correct="true" data-feedback="Correct. The interface should keep people informed with timely, understandable feedback about what is happening.">Visibility of system status</button>
+						<button type="button" class="answer-choice" data-correct="false" data-feedback="Not quite. Consistency matters, but the central issue is that the person cannot tell whether the submission is progressing.">Consistency and standards</button>
+						<button type="button" class="answer-choice" data-correct="false" data-feedback="Not quite. Error prevention is useful, but the scenario's main problem is a missing progress/status signal.">Error prevention</button>
+						<button type="button" class="answer-choice" data-correct="false" data-feedback="Not quite. Recognition rather than recall helps reduce memory load. Here, the person needs feedback about the ongoing task.">Recognition rather than recall</button>
+					</div>
+					<p class="answer-feedback" role="status" aria-live="polite"></p>
+					<p class="compact">Pair prompt: Sketch a progress message that is specific, timely, and accessible.</p>
+				</div>
+			</section>
+
+			<section>
+				<p class="eyebrow">Mini usability review</p>
+				<h2>Go beyond “I don't like it”</h2>
+				<div class="grid three">
+					<div class="card"><h3>1 · Task</h3><p>Choose one real user goal. What does success look like?</p></div>
+					<div class="card"><h3>2 · Evidence</h3><p>Describe what happened: hesitation, wrong turn, repeat action, or question.</p></div>
+					<div class="card"><h3>3 · Heuristic</h3><p>Name the principle and suggest one change you can test.</p></div>
+				</div>
+				<p class="compact">A heuristic evaluation works best when reviewers inspect independently, then compare evidence and prioritize issues.</p>
+			</section>
+
+			<section data-background="#123047">
+				<p class="eyebrow">Section 03</p>
+				<h1>Interface design</h1>
+				<p class="lede">Good design makes the next useful action easier to see and take.</p>
+				<p><span class="pill">Purpose</span><span class="pill">Hierarchy</span><span class="pill">Consistency</span><span class="pill">Feedback</span></p>
+			</section>
+
+			<section>
+				<p class="eyebrow">What makes a great interface?</p>
+				<h2>Clarity is a feature</h2>
+				<div class="grid three">
+					<div class="card"><h3>Purposeful</h3><p>Every screen supports a clear user goal.</p></div>
+					<div class="card"><h3>Understandable</h3><p>Words and controls make their meaning and next step obvious.</p></div>
+					<div class="card"><h3>Consistent</h3><p>Similar actions look and behave alike.</p></div>
+					<div class="card"><h3>Focused</h3><p>Hierarchy and whitespace make priorities easy to scan.</p></div>
+					<div class="card"><h3>Responsive</h3><p>Content adapts to viewport, input method, and context.</p></div>
+					<div class="card"><h3>Inclusive</h3><p>Accessibility and user feedback shape the design from the start.</p></div>
+				</div>
+			</section>
+
+			<section>
+				<p class="eyebrow">Visual comparison</p>
+				<h2>Same task. Different experience.</h2>
+				<div class="grid">
+					<div class="card">
+						<h3>Hard to scan</h3>
+						<div class="mockup bad-mockup" role="img" aria-label="Example of a cluttered, low-contrast sign-up screen">
+							<strong>WELCOME!!! SPECIAL OFFER TODAY!!!</strong>
+							<div class="bar"></div><div class="bar"></div><div class="bar short"></div>
+							<div class="bar"></div><div class="bar medium"></div>
+							<span class="cta">CLICK HERE</span> &nbsp; <span>Maybe later?</span>
+						</div>
+						<p>Competing emphasis, vague action, weak contrast.</p>
+					</div>
+					<div class="card">
+						<h3>Clear next step</h3>
+						<div class="mockup" role="img" aria-label="Example of a focused sign-up screen with a clear heading, one primary action, and readable contrast">
+							<strong>Create your account</strong>
+							<p>Save your progress and continue when you're ready.</p>
+							<div class="bar medium"></div><div class="bar short"></div>
+							<span class="cta">Create account</span>
+						</div>
+						<p>Clear hierarchy, concise copy, one primary action.</p>
+					</div>
+				</div>
+				<p class="compact">The second screen is a starting point, not a universal answer—test it with the people who will use it.</p>
+			</section>
+
+			<section>
+				<p class="eyebrow">Design checklist</p>
+				<h2>Make the important things easy</h2>
+				<div class="grid">
+					<div class="card"><h3>Before styling</h3><p>Who is using this? What are they trying to do? What is the primary action?</p></div>
+					<div class="card"><h3>While designing</h3><p>Group related content, establish hierarchy, use familiar patterns, and keep language direct.</p></div>
+					<div class="card"><h3>Before shipping</h3><p>Check keyboard access, focus, contrast, responsive layouts, and meaningful feedback.</p></div>
+					<div class="card"><h3>After shipping</h3><p>Watch real tasks, gather feedback, and improve the points where people get stuck.</p></div>
+				</div>
+			</section>
+
+			<section>
+				<p class="eyebrow">Try it · Interface design</p>
+				<h2>Redesign the crowded home screen</h2>
+				<div class="activity">
+					<p>A home screen has eight equally prominent buttons, three promotional banners, and no clear starting point. Which first change is most likely to help?</p>
+					<div class="choices" role="group" aria-label="Choose the best first redesign step">
+						<button type="button" class="answer-choice" data-correct="false" data-feedback="Not quite. Adding more visual decoration is unlikely to clarify priorities or make the main task easier to find.">Add animation to draw attention to every button.</button>
+						<button type="button" class="answer-choice" data-correct="true" data-feedback="Correct. Start with user goals: prioritize the most common task, group related actions, and reduce competing content. Then validate with users.">Prioritize common tasks, group actions, and reduce competing content.</button>
+						<button type="button" class="answer-choice" data-correct="false" data-feedback="Not quite. Making every label smaller may fit more content but usually worsens readability without solving the hierarchy problem.">Make all labels smaller so everything fits above the fold.</button>
+						<button type="button" class="answer-choice" data-correct="false" data-feedback="Not quite. A new color palette alone won't resolve competing priorities or clarify which action matters most.">Give each button a different bright color.</button>
+					</div>
+					<p class="answer-feedback" role="status" aria-live="polite"></p>
+					<p class="compact">In pairs: Draw a quick wireframe. Label the primary action and explain what you removed or grouped.</p>
+				</div>
+			</section>
+
+			<section>
+				<p class="eyebrow">Take it with you</p>
+				<h2>Design. Check. Learn. Repeat.</h2>
+				<div class="diagram" aria-label="An iterative design loop: understand people, design, check accessibility and usability, learn, and repeat">
+					<div class="diagram-step">Understand people's goals</div>
+					<div class="arrow" aria-hidden="true">→</div>
+					<div class="diagram-step">Design a clear path</div>
+					<div class="arrow" aria-hidden="true">→</div>
+					<div class="diagram-step">Check access and usability</div>
+					<div class="arrow" aria-hidden="true">↻</div>
+					<div class="diagram-step">Learn and improve</div>
+				</div>
+				<ul class="source">
+					<li><a href="https://www.w3.org/WAI/standards-guidelines/wcag/">W3C: Web Content Accessibility Guidelines (WCAG)</a></li>
+					<li><a href="https://www.section508.gov/manage/laws-and-policies/">Section508.gov: Laws and Policies</a></li>
+					<li><a href="https://www.nngroup.com/articles/ten-usability-heuristics/">Nielsen Norman Group: 10 Usability Heuristics</a></li>
+				</ul>
+				<p class="compact">Questions? Choose a screen you use every day and name one change that could make it clearer, more usable, or more accessible.</p>
+			</section>
+		</div>
+	</div>
+
+	<script src="lib/js/head.min.js"></script>
+	<script src="js/reveal.js"></script>
+	<script>
+		document.querySelectorAll('.activity').forEach(function(activity) {
+			var choices = activity.querySelectorAll('.answer-choice');
+			var feedback = activity.querySelector('.answer-feedback');
+
+			choices.forEach(function(choice) {
+				choice.setAttribute('aria-pressed', 'false');
+				choice.addEventListener('click', function() {
+					choices.forEach(function(item) {
+						item.setAttribute('aria-pressed', item === choice ? 'true' : 'false');
+					});
+					feedback.textContent = choice.getAttribute('data-feedback');
+					feedback.classList.toggle('is-correct', choice.getAttribute('data-correct') === 'true');
+					feedback.classList.toggle('is-incorrect', choice.getAttribute('data-correct') !== 'true');
+				});
+			});
+		});
+
+		Reveal.initialize({
+			controls: true,
+			progress: true,
+			history: true,
+			center: true,
+			transition: 'slide',
+			dependencies: [
+				{ src: 'lib/js/classList.js', condition: function() { return !document.body.classList; } },
+				{ src: 'plugin/notes/notes.js', async: true }
+			]
+		});
+	</script>
+</body>
+</html>
