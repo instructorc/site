@@ -1,0 +1,96 @@
+/* Galactic Text Animation for Homepage */
+
+.galactic-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  width: 100%;
+  background: white;
+  position: relative;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+.galactic-text {
+  font-size: 2.1vh;
+  font-weight: 800;
+  letter-spacing: 8px;
+  font-family: 'Montserrat', sans-serif;
+  position: relative;
+  display: inline-block;
+  margin: 0;
+  padding: 0;
+  line-height: 1;
+  background-image: url('../images/ai/bg_animated.gif');
+  background-position: center;
+  background-size: cover;
+  background-repeat: repeat;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* SVG style for galactic effect */
+.nf-svg {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.galactic-container h1 {
+  position: relative;
+  z-index: 1;
+}
+
+.galactic-svg-circle {
+  fill: none;
+  stroke: #000;
+  opacity: 0.1;
+  stroke-width: 1;
+}
+
+.galactic-star {
+  fill: #000;
+  opacity: 0.6;
+}
+
+.galactic-star-animated {
+  animation: twinkle 3s ease-in-out infinite;
+}
+
+@keyframes twinkle {
+  0%, 100% {
+    opacity: 0.3;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .galactic-text {
+    font-size: 90px;
+    letter-spacing: 5px;
+  }
+}
+
+@media (max-width: 768px) {
+  .galactic-text {
+    font-size: 60px;
+    letter-spacing: 3px;
+  }
+}
+
+@media (max-width: 480px) {
+  .galactic-text {
+    font-size: 40px;
+    letter-spacing: 2px;
+  }
+}

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+		<title>The 5w's of AI | The Who, What, When, Where, and Why</title>
+
+		<link rel="stylesheet" href="css/reveal.css">
+		<link rel="stylesheet" href="css/theme/luc.css">
+
+		<!-- Theme used for syntax highlighting of code -->
+		<link rel="stylesheet" href="lib/css/zenburn.css">
+
+		<!-- Printing and PDF exports -->
+		<script>
+			var link = document.createElement( 'link' );
+			link.rel = 'stylesheet';
+			link.type = 'text/css';
+			link.href = window.location.search.match( /print-pdf/gi ) ? 'css/print/pdf.css' : 'css/print/paper.css';
+			document.getElementsByTagName( 'head' )[0].appendChild( link );
+		</script>
+		<link rel="preconnect" href="https://fonts.gstatic.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com">
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100;800&display=swap" rel="stylesheet">
+		<link rel="stylesheet" href="css/galactic-text.css">
+	</head>
+	<body>
+		<div class="reveal">
+			<div class="slides">
+				<section data-background="#f5f5f5">
+				
+					<h1 class="galactic-text" style="font-size: 4em">The 5w's of AI</h1>
+				    <h3 style="color: #000; font-weight: 200;">Instructor: Chris Fulton</h3>
+				    <img src="images/LOY_black.svg" style="position: fixed; width: 20%; bottom: 0; margin-left: -10%; margin-bottom: 5%;" alt="Loyola University logo">
+				</section>
+				<section data-background="#f5f5f5" data-background-size="contain" style="top: 0;">
+				    <h2>Agenda</h2>
+				    <ul style="font-size: 26px;">
+						<li>What is AI?</li>
+							<ul>
+								<li>Diagramming AI: What is AI? What is Machine Learning? </li>
+							</ul>
+						
+						<li>Who and When was AI created?</li>
+							<ul>
+								<li>AI Timeline and Major Milestones</li>
+								<li>Major Milestones Activity</li>
+							</ul>
+						
+						<li>Where is AI headed</li>
+							<ul>
+								<li>Artificial General Intelligence (AGI) + Artificial Super Intelligence (ASI)</li>
+								<li>IoT, Robotics, Internet Enabled Devices</li>
+							</ul>
+						
+						<li>Why is AI impactful and potentially harmful</li>
+							<ul>
+								<li>Case Overview: Reimagining a Tech Giant: The IBM Digital Transformation Blueprint</li>
+								<li>SWOT Analysis - Discussion + Activity</li>
+							</ul>
+						</ul>
+				   
+				</section>
+
+
+				<section data-background="images/ai/underwater_bg.jpg">
+					<h1 style="color: white; background-color: rgba(0,0,0, .6); padding: 3px;">What is considered Artificial Intelligence (AI)?</h1>
+				</section>
+				<section data-background="#fff">
+					<h3>Terminolgy and Acronyms</h3>
+					
+					<div id="flexcontain">
+						<div class="box red" style="font-size: 16px; margin: 10px; background-color: #eee; height: 225px; color: #111;"><p><b style="font-size: 28px;">Gartner</b> <br>"an innovation that breaks into the market with the potential for significant business and social impact over the next five to ten years."    </p></div>
+						<div class="box blue" style="font-size: 16px; margin: 10px; background-color: #eee; height: 225px; color: #111;"><p><b style="font-size: 28px;">World Economic Forum</b> <br>"discusses emerging technologies within the context of the "Fourth Industrial Revolution, technologies are seen as transformative, altering existing industries and creating new ones."  </p></div>
+						<div class="box green" style="font-size: 16px; margin: 10px; background-color: #eee; height: 225px; color: #111;"><p><b style="font-size: 28px;">McKinsey and Company</b> <br> "innovations that drive rapid change across industries, influencing business strategies and operations"  </p></div>
+
+						<div class="box red" style="font-size: 16px; margin: 10px; background-color: #eee; height: 225px; color: #111;"><p><b style="font-size: 28px;">Forrestor</b> <br> "those that are in the early stages of maturity but have the potential to become significant drivers of business innovation and disruption" </p></div>
+						<div class="box blue" style="font-size: 16px; margin: 10px; background-color: #eee; height: 225px; color: #111;"><p><b style="font-size: 28px;">Lux Research</b> <br> "technologies that have the potential to transform industries through scientific innovation"</p></div>
+						<div class="box green" style="font-size: 16px; margin: 10px; background-color: #eee; height: 225px; color: #111;"><p><b style="font-size: 28px;">Deloitte</b> <br>"innovations that create or reshape industries and markets by introducing new capabilities or redefining existing ones."  </p></div>
+
+					</div>
+				</section>
+				<section data-background="#fff" data-background-size="contain" style="top: 0;">
+				    <h2>Working Definition</h2>
+				    <p>Emerging Technology refers to <strong>new, innovative, and rapidly evolving technologies</strong> that have the potential to <strong>significantly impact industries, economies, and society.</strong> They may introduce <strong>new capabilities, disrupt exiting markets, or create entirely new industries.</strong>.</p>
+				</section>
+				
+			</div>
+		</div>
+
+		<script src="lib/js/head.min.js"></script>
+		<script src="js/reveal.js"></script>
+		<script src="js/galactic-text.js"></script>
+
+		<script>
+			// More info about config & dependencies:
+			// - https://github.com/hakimel/reveal.js#configuration
+			// - https://github.com/hakimel/reveal.js#dependencies
+			Reveal.initialize({
+				dependencies: [
+					{ src: 'plugin/markdown/marked.js' },
+					{ src: 'plugin/markdown/markdown.js' },
+					{ src: 'plugin/notes/notes.js', async: true },
+					{ src: 'plugin/highlight/highlight.js', async: true, callback: function() { hljs.initHighlightingOnLoad(); } }
+				]
+			});
+		</script>
+	</body>
+</html>
