@@ -295,6 +295,8 @@
 			}
 		</style>
 		<link rel="stylesheet" href="css/galactic-text.css">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous">
+		<link rel="stylesheet" href="css/interactive-slides.css">
 	</head>
 	<body>
 		<div class="reveal">
@@ -312,111 +314,313 @@
 							<h2 style="font-size: 72px;">Agenda<span style="color: #d34b3f;">.</span></h2>
 							<!-- <p class="agenda-subtitle">Ninety minutes,<br>two build labs.</p> -->
 							<div class="agenda-feature" aria-live="polite">
-								<span class="agenda-feature-label">Selected topic</span>
-								<span class="agenda-feature-title">Why slide decks are changing</span>
+								<!--<span class="agenda-feature-label">Selected topic</span>-->
+								<span class="agenda-feature-title"></span>
 							</div>
 						</div>
 						<div class="agenda-list" style="width: 500px" aria-label="Agenda topics">
-							<button class="agenda-choice" type="button" aria-pressed="true"><span class="agenda-choice-number">01</span><span class="agenda-choice-title" style="margin-left: 30px; font-size: 30px;">Why slide decks are changing</span><span class="agenda-choice-time">10 min</span></button>
-							<button class="agenda-choice" type="button" aria-pressed="false"><span class="agenda-choice-number">02</span><span class="agenda-choice-title" style="margin-left: 30px; font-size: 30px;">Vibe coding and the toolkit</span><span class="agenda-choice-time">15 min</span></button>
-							<button class="agenda-choice" type="button" aria-pressed="false"><span class="agenda-choice-number">03</span><span class="agenda-choice-title" style="margin-left: 30px; font-size: 30px;">Prompting and building</span><span class="agenda-choice-time">30 min</span></button>
-							<button class="agenda-choice" type="button" aria-pressed="false"><span class="agenda-choice-number">04</span><span class="agenda-choice-title" style="margin-left: 30px; font-size: 30px;">Interaction, access, security, and publishing</span><span class="agenda-choice-time">15 min</span></button>
+							<button class="agenda-choice" type="button" aria-pressed="true" data-description="How presentations are moving from static slides to interactive experiences."><span class="agenda-choice-number">01</span><span class="agenda-choice-title" style="margin-left: 30px; font-size: 30px;">Why slide decks are changing</span><span class="agenda-choice-time">10 min</span></button>
+							<button class="agenda-choice" type="button" aria-pressed="false" data-description="What vibe coding is and the tools we'll use to do it."><span class="agenda-choice-number">02</span><span class="agenda-choice-title" style="margin-left: 30px; font-size: 30px;">Vibe coding and the toolkit</span><span class="agenda-choice-time">15 min</span></button>
+							<button class="agenda-choice" type="button" aria-pressed="false" data-description="Write effective prompts and build your own interactive slide."><span class="agenda-choice-number">03</span><span class="agenda-choice-title" style="margin-left: 30px; font-size: 30px;">Prompting and building</span><span class="agenda-choice-time">30 min</span></button>
+							<button class="agenda-choice" type="button" aria-pressed="false" data-description="Make your work interactive, accessible, and secure, then share it."><span class="agenda-choice-number">04</span><span class="agenda-choice-title" style="margin-left: 30px; font-size: 30px;">Interaction, access, security, and publishing</span><span class="agenda-choice-time">15 min</span></button>
 						</div>
 					</div>
 				</section>
 
 				<section data-background="#FF6B4A">
-					<h1 style="color: whitesmoke;">Treat your presentation like a product not a file.</h1>
+					<h1 style="color: whitesmoke; font-weight: 700">Treat your presentation like a product not a file.</h1>
 				</section>
-				<section data-background="#fff">
-					<h4>Development Environment + Resources</h4>
-					<div id="flexcontain">
 
-						<div class="box red" style="margin: 10px; padding-top: 5%; height: 700px; background-color: #fff; color: #111; flex-grow: 2;"><a href="https://codesandbox.io/p/sandbox/64w6hj" target="_blank"><img src="images/frontend/codesandbox_web_image.PNG" width="500" alt="visual of codesandbox.io templates webpage" /></a></div>
-						<div class="box">
-							<p style="background-color:rgba(255, 255, 255, 0.7); color: black; font-size: .6em;"><strong>How will we construct our code?</strong><br>We'll use an online text-editor called codesandbox.io.  </p>
-							<p style="background-color:rgba(255, 255, 255, 0.7); color: black; font-size: .6em;"><strong>Create an Account</strong><br> Click on image to the left and create an account. *If you do not have a Google or Apple account, you can quickly create a Github account and sign-in </p>
-							<p style="background-color:rgba(255, 255, 255, 0.7); color: black; font-size: .6em;"><strong>Fork the project</strong><br> Click the "Fork" button in upper right hand corner to duplicate the web project.</p>
-	
+				<!-- 5 Possibility -->
+				<section data-background-color="#FFFFFF">
+					<div class="s">
+						<div class="head"><p class="eyebrow">The possibility</p><h2>What an interactive presentation can do</h2></div>
+						<div class="grid4">
+							<div class="card"><div class="chip c"><i class="fa-solid fa-users"></i></div><h3>Audience input</h3><p>Polls, votes, and questions that shape the talk.</p></div>
+							<div class="card"><div class="chip t"><i class="fa-solid fa-chart-line"></i></div><h3>Explorable data</h3><p>Filters and sliders replace a screenshot of a chart.</p></div>
+							<div class="card"><div class="chip c"><i class="fa-solid fa-play"></i></div><h3>Live demos</h3><p>Show the real thing instead of describing it.</p></div>
+							<div class="card"><div class="chip t"><i class="fa-solid fa-code-branch"></i></div><h3>Branching stories</h3><p>Let the room choose the next section.</p></div>
 						</div>
-					</div>
-				</section>
-				<section>
-					<h4>What is HTML?  What is CSS?</h4>
-					<img src="images/frontend/house_css.png" alt="House, HTML, CSS analogy graphic">
-			
-					<p style="font-size: .7em;"><strong>HTML</strong> Provides structure to site content.  <b>CSS</b> Shapes and formats the site content</p>
-				</section>
-				<section data-background="#fefde7">
-				    <h2 style="font-size: 2.3em; color: #45378d;"><span style=" margin: 3px; padding: 2px;">What is the <span style=" margin: 3px; padding: 8px; background-color: #cae0cb;">DOM?!</span></h2>
-					
-					<img src="images/frontend/htmlstructure.png" width="620" alt="Document Object Model Structure" /><br />
-
-					<!--<h4 style="color: white;"><a href="https://www.mongodb.com/databases/json-database#json-database-examples" target="_blank">Databases</a>  |   <a href="https://docs.aws.amazon.com/neptune/latest/userguide/machine-learning-processing-training-config-file-example.html" target="_blank">Configuration</a> |   <a href="" target="_blank">REST API</a> </h4>-->
-				</section>
-				<section data-background="#fff">
-					<h4>Most Commonly Used HTML Tags</h4>
-					<div id="flexcontain">
-
-						<div class="box red" style="font-size: 20px; margin: 10px; height: 550px; background-color: #fff; color: #111;">
-							<img src="images/frontend/commonly_used_html_tags.jpg" width="600" alt="commonly used html tags"/>
-							<cite style="font-size: 12px; margin-top: -28px;">Source: https://medium.com/healthwellnext/how-to-write-html-part-2-understanding-tags-fd8fc583a06a</cite>
-						</div>
-						<div class="box">
-							<p style="font-size: .7em;"> To the left, you will find a list of some of the most commonly used HTML tags. <br><br> Below is a link to W3 Schools that provides an exhaustive list of tags along with an example.</p>
-							<a href="https://www.w3schools.com/tags/default.asp" target="_blank"><div id="jsonbutton">List of HTML tags</div></a>
-						</div>
-						
-					</div>
-				</section>
-				<section data-background="#fff">
-					<h4>Void or Empty Elements</h4>
-					
-					<div id="flexcontain">
-						<div class="box_two" style="font-size: 22px;">
-							<ul>	
-								<li style="font-size: 22px;">Some HTML elements contain only a single tag. These are known as <b>void elements</b></li>
-   								<li style="font-size: 22px;">Commonly used empty/void elements include:</li>
-   								<ul>
-   									<li style="font-size: 14px;"><xmp><img src="face.jpg" alt="Happy Face" ></xmp></li>
-   									<li style="font-size: 14px;"><xmp><link href="css/style.css" type="text/css" rel="stylesheet" ></xmp></li>
-   									<li style="font-size: 14px;"><xmp><br></xmp></li>
-   									<li style="font-size: 14px;"><xmp><meta charset="UTF-8"></xmp></li>
-   								</ul>
-							</ul>
-						</div>
-						<div class="box_two" style="font-size: 22px; margin: 10px;">
-							<img src="../webdev/images/html/voidelements.PNG" alt="Picture of void elements">
-						</div>
-					</div>
-				</section>
-				<section data-background="white" style="background-size: 80%;">
-					<h4 style="background-color:rgba(255, 255, 255, 0.7); color: black;">HTML Syntax and Rules</h4>
-					<img src="images/frontend/html_syntax_rules.png" width="700" alt="image of h1 element with explanation of syntax" /><br />
-					<cite style="font-size: 12px; margin-top: -28px;">Source: https://medium.com/geekculture/rest-architectural-constraints-495a50ae0651</cite>
-					<div id="flexcontain">
-						<div class="box" style="font-size: 24px; margin: 10px; height: 170px; background-color: #eee;"><h3 style="margin-top: 10px; margin-bottom: -15px;">Start Tag</h3><p style="font-size: .9em; font-variant: small-caps;">Consist of the name of the tag enclosed by greater and less than sign. Ex. &lt;p&gt;</div>
-						<div class="box" style="font-size: 24px; margin: 10px; height: 170px; background-color: #eee;"><h3 style="margin-top: 10px; margin-bottom: -15px;">Content Text</h3><p style="font-size: .9em; font-variant: small-caps;">Place the content between opening and closing tag you would like to give structure to.</p></div>
-						<div class="box" style="font-size: 24px; margin: 10px; height: 170px; background-color: #eee;"><h3 style="margin-top: 10px; margin-bottom: -15px;">End Tag</h3><p style="font-size: .9em; font-variant: small-caps;">Consist of the name of the tag enclosed by &lt;/p&gt;</p></div>
-
+						<aside class="notes">The next four slides demonstrate each of these, one at a time.</aside>
 					</div>
 				</section>
 
-				<section data-background="#fff">
-					<h2 style="font-size: 1em; color: #057b5f;"><span style=" margin: 3px; padding: 2px;">A few HTML <span style=" margin: 3px; padding: 8px; background-color: #cae0cb;">Considerations</span>!</h2>
-					<div id="flexcontain">
-
-						<div class="box red" style="margin: 10px; padding-top: 5%; height: 600px; background-color: #fff; color: #111; flex-grow: 2;"><img src="images/frontend/html_considerations.PNG" alt="Image of HTML DOM Structure" style="max-width: 103%;"/></div>
-						<div class="box">
-							<p style="background-color:rgba(255, 255, 255, 0.7); color: black; font-size: .5em;" class="fragment" data-fragment-index="0"><strong><code style="color: blue;">Indentation + Nesting of HTML tags</code></strong><br>Indentation is good coding practice - Easier to read and understand code.  Nesting the tags establishes a child/parent relationship and complies to DOM tree structure </p>
-							<p style="background-color:rgba(255, 255, 255, 0.7); color: black; font-size: .5em;" class="fragment" data-fragment-index="2"><strong><code style="color: rgb(236, 20, 20);">Understanding the &lt;div&gt; tag, </code></strong><br> The div tag serves as a container to group tags. Other container tags include &lt;header&gt;,&lt;nav&gt;, &lt;footer&gt;, &lt;section&gt;, &lt;article&gt;,&lt;aside&gt;. </p>
-							<p style="background-color:rgba(255, 255, 255, 0.7); color: black; font-size: .5em;" class="fragment" data-fragment-index="3"><strong><code style="color: green;">Attributes</code></strong><br> Placed in the opening tag and provides additional information to tag.</p>
-							<p style="background-color:rgba(255, 255, 255, 0.7); color: black; font-size: .5em;" class="fragment" data-fragment-index="4"><strong><code style="color: orangered;">Linking to External Resources</code></strong><br> Including images or linking to a style sheet</p>
-
+				<!-- Demo: Audience input -->
+				<section data-background-color="#F5F5F5">
+					<div class="s">
+						<div class="head"><p class="eyebrow">Demo 1 &nbsp;|&nbsp; Audience input</p><h2>What would you make interactive first?</h2></div>
+						<div id="poll">
+							<div class="bar-row"><button type="button">A lesson</button><div class="track"><div class="fill"></div></div><span class="value"></span></div>
+							<div class="bar-row"><button type="button">A conference talk</button><div class="track"><div class="fill"></div></div><span class="value"></span></div>
+							<div class="bar-row"><button type="button">A staff training</button><div class="track"><div class="fill"></div></div><span class="value"></span></div>
+							<div class="bar-row"><button type="button">A project pitch</button><div class="track"><div class="fill"></div></div><span class="value"></span></div>
 						</div>
+						<div class="demo-controls"><button type="button" id="poll-reset">Reset votes</button></div>
+						<p class="small">Votes are counted on this screen only. Nothing is sent or stored.</p>
+						<aside class="notes">Ask for a show of hands and click once per hand, or invite people up to click. Collecting votes from phones needs a polling service.</aside>
 					</div>
 				</section>
 
+				<!-- Demo: Explorable data -->
+				<section data-background-color="#FFFFFF">
+					<div class="s">
+						<div class="head"><p class="eyebrow">Demo 2 &nbsp;|&nbsp; Explorable data</p><h2>Where does our time go?</h2></div>
+						<div class="demo-controls" role="group" aria-label="Filter sections">
+							<button type="button" data-filter="all" aria-pressed="true">All sections</button>
+							<button type="button" data-filter="talk" aria-pressed="false">Presentation</button>
+							<button type="button" data-filter="build" aria-pressed="false">Hands-on</button>
+						</div>
+						<div id="chart">
+							<div class="bar-row" data-minutes="10" data-type="talk"><span>Why decks are changing</span><div class="track"><div class="fill"></div></div><span class="value"></span></div>
+							<div class="bar-row" data-minutes="15" data-type="talk"><span>Vibe coding and toolkit</span><div class="track"><div class="fill"></div></div><span class="value"></span></div>
+							<div class="bar-row" data-minutes="30" data-type="build"><span>Prompting and building</span><div class="track"><div class="fill"></div></div><span class="value"></span></div>
+							<div class="bar-row" data-minutes="15" data-type="talk"><span>Interaction to publishing</span><div class="track"><div class="fill"></div></div><span class="value"></span></div>
+						</div>
+						<div class="slider" data-prevent-swipe>
+							<label for="session-length">Session length</label>
+							<input type="range" id="session-length" min="40" max="120" step="5" value="70">
+							<span id="session-length-value"></span>
+						</div>
+						<p class="lead" id="chart-total" aria-live="polite"></p>
+						<aside class="notes">The bars start with the agenda timings. Move the slider and ask how the plan would change for a shorter or longer slot.</aside>
+					</div>
+				</section>
+
+				<!-- Demo: Live demo -->
+				<section data-background-color="#F5F5F5">
+					<div class="s">
+						<div class="head"><p class="eyebrow">Demo 3 &nbsp;|&nbsp; Live demo</p><h2>Change the code, see it run</h2></div>
+						<div class="editor" data-prevent-swipe>
+							<div>
+								<label for="demo-code">Code</label>
+								<textarea id="demo-code" spellcheck="false">&lt;body style="font-family: sans-serif; text-align: center"&gt;
+  &lt;h1 style="color: teal"&gt;Hello, room!&lt;/h1&gt;
+  &lt;button onclick="count.textContent++"&gt;
+    Click me
+  &lt;/button&gt;
+  &lt;p&gt;Clicks: &lt;span id="count"&gt;0&lt;/span&gt;&lt;/p&gt;
+&lt;/body&gt;</textarea>
+							</div>
+							<div>
+								<span class="label">Result</span>
+								<iframe id="demo-preview" title="Live preview of the code" sandbox="allow-scripts"></iframe>
+							</div>
+						</div>
+						<p class="small">Try changing the greeting or the color. Click outside the editor to use the arrow keys again.</p>
+						<aside class="notes">Ask the room for a new greeting and color, then type them in.</aside>
+					</div>
+				</section>
+
+				<!-- Demo: Branching story -->
+				<section data-background-color="#FFFFFF">
+					<div class="s">
+						<div class="head"><p class="eyebrow">Demo 4 &nbsp;|&nbsp; Branching story</p><h2>You choose where we go next</h2></div>
+						<div class="grid3 paths">
+							<button type="button" data-branch="toolkit">The toolkit<span>Which builders can you use?</span></button>
+							<button type="button" data-branch="prompting">Prompting<span>What makes a strong request?</span></button>
+							<button type="button" data-branch="safety">Safe practice<span>What should you never paste?</span></button>
+						</div>
+						<p class="lead">Or press the right arrow to continue in order.</p>
+						<aside class="notes">Take a quick vote and click the winner. The deck continues in order from there, so use the slide overview (Esc) to come back to anything you skipped.</aside>
+					</div>
+				</section>
+
+				<!-- 6 Loop -->
+				<section data-background-color="#F5F5F5">
+					<div class="s">
+						<div class="head"><p class="eyebrow">Vibe coding</p><h2>Describe, generate, run, refine</h2></div>
+						<div class="steps">
+							<div class="step fragment fade-up"><span class="n">1</span><h3>Describe</h3><p>Say what you want in plain language.</p></div>
+							<i class="fa-solid fa-chevron-right arrow"></i>
+							<div class="step fragment fade-up"><span class="n">2</span><h3>Generate</h3><p>The AI writes the code for you.</p></div>
+							<i class="fa-solid fa-chevron-right arrow"></i>
+							<div class="step fragment fade-up"><span class="n">3</span><h3>Run</h3><p>Open the result in a browser.</p></div>
+							<i class="fa-solid fa-chevron-right arrow"></i>
+							<div class="step fragment fade-up"><span class="n">4</span><h3>Refine</h3><p>React, then ask for changes.</p></div>
+						</div>
+						<p class="lead">You steer with words and judgment. The AI handles the syntax.</p>
+						<aside class="notes">Define vibe coding simply: you describe the outcome, an AI writes the code, you run it and react. Emphasize that the skill is in describing clearly and judging the result, not in typing code.</aside>
+					</div>
+				</section>
+
+				<!-- 7 Toolkit -->
+				<section id="toolkit" data-background-color="#FFFFFF">
+					<div class="s">
+						<div class="head"><p class="eyebrow">Toolkit</p><h2>The vibe coding landscape</h2></div>
+						<table>
+							<tr><th style="width:22%">Category</th><th style="width:38%">Tools</th><th>Best for</th></tr>
+							<tr><td>Chat builders</td><td>Claude, ChatGPT, Gemini</td><td>Fast single page prototypes</td></tr>
+							<tr><td>App builders</td><td>Lovable, Bolt, v0, Replit</td><td>Hosted apps with a visual preview</td></tr>
+							<tr><td>AI code editors</td><td>Cursor, Windsurf, Claude Code</td><td>Full control of project files</td></tr>
+							<tr><td>Hosting</td><td>GitHub Pages, Netlify, Vercel</td><td>Free static sites with a link</td></tr>
+							<tr><td>Audience tools</td><td>Mentimeter, Canva Live, Prezi</td><td>Live polls and reactions</td></tr>
+						</table>
+						<p class="small">Features and plans change often. Check each tool before you recommend it.</p>
+						<aside class="notes">Do not try to cover every tool. Tell the room the categories matter more than the brands. Chat builders are the easiest start. App builders add hosting and a visual editor. Code editors give the most control. The last row is the traditional route, shown for contrast: audience tools add engagement to a normal deck, while vibe coding builds the whole experience.</aside>
+					</div>
+				</section>
+
+				<!-- 8 Models -->
+				<section data-background-color="#F5F5F5">
+					<div class="s">
+						<div class="head"><p class="eyebrow">Under the hood</p><h2>The models behind the tools</h2></div>
+						<div class="grid4">
+							<div class="model"><div class="mark"><i class="fa-solid fa-bolt"></i></div><span class="co">OpenAI</span><span class="nm">GPT</span></div>
+							<div class="model"><div class="mark"><i class="fa-solid fa-feather-pointed"></i></div><span class="co">Anthropic</span><span class="nm">Claude</span></div>
+							<div class="model"><div class="mark"><i class="fa-solid fa-gem"></i></div><span class="co">Google</span><span class="nm">Gemini</span></div>
+							<div class="model"><div class="mark"><i class="fa-solid fa-infinity"></i></div><span class="co">Meta</span><span class="nm">Llama</span></div>
+							<div class="model"><div class="mark"><i class="fa-solid fa-wind"></i></div><span class="co">Mistral AI</span><span class="nm">Mistral</span></div>
+							<div class="model"><div class="mark"><i class="fa-solid fa-satellite-dish"></i></div><span class="co">xAI</span><span class="nm">Grok</span></div>
+							<div class="model"><div class="mark"><i class="fa-solid fa-water"></i></div><span class="co">DeepSeek</span><span class="nm">DeepSeek</span></div>
+							<div class="model"><div class="mark"><i class="fa-solid fa-window-restore"></i></div><span class="co">Microsoft</span><span class="nm">Copilot</span></div>
+						</div>
+						<p class="small">Names shown as text. Product and company names belong to their owners.</p>
+						<aside class="notes">Most builders in the toolkit run on one or more of these model families, so the tool you pick and the model underneath are two separate choices. Many tools let you switch models. If you have official logo files from each company's brand page, replace the icon squares with them.</aside>
+					</div>
+				</section>
+
+				<!-- 9 Stack -->
+				<section data-background-color="#FFFFFF">
+					<div class="s">
+						<div class="head"><p class="eyebrow">Our workshop stack</p><h2>Pick one builder and stay with it</h2></div>
+						<div class="row">
+							<div class="card"><div class="chip c"><i class="fa-solid fa-hammer"></i></div><p class="eyebrow" style="color:var(--teal-deep)">Step 1</p><h3>Build</h3><p>Choose one AI builder from the toolkit. Everyone in the room uses the same kind.</p></div>
+							<div class="card"><div class="chip t"><i class="fa-solid fa-display"></i></div><p class="eyebrow" style="color:var(--teal-deep)">Step 2</p><h3>Run</h3><p>Any modern browser works. Navigate with the arrow keys.</p></div>
+							<div class="card"><div class="chip c"><i class="fa-solid fa-cloud-arrow-up"></i></div><p class="eyebrow" style="color:var(--teal-deep)">Step 3</p><h3>Publish</h3><p>Netlify, GitHub Pages, or Vercel give you a shareable link.</p></div>
+						</div>
+						<aside class="notes">Settle the tool choice here. Recommend a single chat builder for the labs so troubleshooting stays simple. Participants who already use another tool can keep it, but they are on their own for tool specific help.</aside>
+					</div>
+				</section>
+
+				<!-- 10 Anatomy -->
+				<section id="prompting" data-background-color="#F5F5F5">
+					<div class="s">
+						<div class="head"><p class="eyebrow">Prompting</p><h2>Six parts of a strong prompt</h2></div>
+						<div class="grid3">
+							<div class="card w"><h3>Audience</h3><p>Who is in the room and what they already know.</p></div>
+							<div class="card w"><h3>Goal</h3><p>What they should think, feel, or do afterward.</p></div>
+							<div class="card w"><h3>Structure</h3><p>How many sections and in what order.</p></div>
+							<div class="card w"><h3>Interaction</h3><p>Polls, reveals, quizzes, or clickable diagrams.</p></div>
+							<div class="card w"><h3>Style</h3><p>Colors, type, mood, and layout.</p></div>
+							<div class="card w"><h3>Limits</h3><p>One file, no accounts, works offline.</p></div>
+						</div>
+						<aside class="notes">Show that a good prompt reads like a creative brief. Ask the room for a sample audience and goal, then say the six parts aloud as you fill them in.</aside>
+					</div>
+				</section>
+
+				<!-- 11 Prompt -->
+				<section data-background-color="#FFFFFF">
+					<div class="s">
+						<div class="head"><p class="eyebrow">Starter prompt</p><h2>Copy this, then make it yours</h2></div>
+						<div class="prompt">Build a one page interactive presentation for <b>[audience]</b> about <b>[topic]</b>. Create six full screen sections that advance with the arrow keys. Add a live poll on section three and a clickable diagram on section four. Use a dark background, large type, and high contrast colors. Keep everything in a single HTML file with no external services.</div>
+						<p class="lead">Replace the brackets with your own details before you run it.</p>
+						<aside class="notes">Share this prompt in the chat or on a handout so people can paste it. Point out how it covers audience, structure, interaction, style, and limits.</aside>
+					</div>
+				</section>
+
+				<!-- 12 Lab one -->
+				<section data-background-color="#FF6B4A" data-state="coral">
+					<div class="s center onCoral">
+						<p class="eyebrow">Build lab one &nbsp;|&nbsp; 20 minutes</p>
+						<h1 style="font-size:60px">Build your opening three screens</h1>
+						<ol class="list" style="list-style:none;padding:0;margin:0">
+							<li><i class="fa-solid fa-1" style="color:#1F2328"></i>Choose a topic you really present.</li>
+							<li><i class="fa-solid fa-2" style="color:#1F2328"></i>Fill in the starter prompt.</li>
+							<li><i class="fa-solid fa-3" style="color:#1F2328"></i>Run the result and ask for two changes.</li>
+						</ol>
+						<aside class="notes">Circulate. Common issues: prompts that are too vague, and people asking for everything at once. Encourage short, specific follow up requests. Call time at twenty minutes and ask two volunteers to show their screens.</aside>
+					</div>
+				</section>
+
+				<!-- 13 Patterns -->
+				<section data-background-color="#FFFFFF">
+					<div class="s">
+						<div class="head"><p class="eyebrow">Interaction</p><h2>Four patterns that work</h2></div>
+						<div class="grid2">
+							<div class="card row1"><div class="chip c"><i class="fa-solid fa-hand-pointer"></i></div><div><h3>Reveal on click</h3><p>Hide the answer until the room has guessed.</p></div></div>
+							<div class="card row1"><div class="chip t"><i class="fa-solid fa-circle-question"></i></div><div><h3>Quiz with feedback</h3><p>Check understanding with instant responses.</p></div></div>
+							<div class="card row1"><div class="chip t"><i class="fa-solid fa-sliders"></i></div><div><h3>Slider that moves a chart</h3><p>Let people see how an input changes a result.</p></div></div>
+							<div class="card row1"><div class="chip c"><i class="fa-solid fa-route"></i></div><div><h3>Branching path</h3><p>Offer two directions and follow the room.</p></div></div>
+						</div>
+						<aside class="notes">Pick one pattern as the model for lab two. Remind participants to add one interaction, not four. A single working interaction beats a crowded page.</aside>
+					</div>
+				</section>
+
+				<!-- 14 Accessibility -->
+				<section data-background-color="#F5F5F5">
+					<div class="s">
+						<div class="head"><p class="eyebrow">Design with intent</p><h2>Accessibility is part of the prompt</h2></div>
+						<table>
+							<tr><th style="width:26%">Check</th><th>Ask the AI for</th></tr>
+							<tr><td><i class="fa-solid fa-circle-half-stroke" style="color:var(--teal-deep);margin-right:10px"></i>Contrast</td><td>Text meets 4.5 to 1 against its background</td></tr>
+							<tr><td><i class="fa-solid fa-keyboard" style="color:var(--teal-deep);margin-right:10px"></i>Keyboard</td><td>Every control works without a mouse</td></tr>
+							<tr><td><i class="fa-solid fa-image" style="color:var(--teal-deep);margin-right:10px"></i>Alt text</td><td>Every image and chart has a text description</td></tr>
+							<tr><td><i class="fa-solid fa-person-running" style="color:var(--teal-deep);margin-right:10px"></i>Motion</td><td>Respect reduced motion settings</td></tr>
+							<tr><td><i class="fa-solid fa-heading" style="color:var(--teal-deep);margin-right:10px"></i>Headings</td><td>Use real headings in a logical order</td></tr>
+						</table>
+						<aside class="notes">AI generated pages often look polished and still fail basic accessibility. Tell participants to name these requirements in the prompt, then test with the keyboard only. Ask the AI to explain how it met each one.</aside>
+					</div>
+				</section>
+
+				<!-- 15 Security -->
+				<section id="safety" data-background-color="#FFFFFF">
+					<div class="s">
+						<div class="head"><p class="eyebrow">Safe practice</p><h2>Security and privacy basics</h2></div>
+						<ul class="list">
+							<li><i class="fa-solid fa-key"></i>Never paste API keys, passwords, or student data into a prompt.</li>
+							<li><i class="fa-solid fa-magnifying-glass"></i>Read the generated code before you run it.</li>
+							<li><i class="fa-solid fa-triangle-exclamation"></i>Avoid unknown third party scripts. Prefer plain HTML, CSS, and JavaScript.</li>
+							<li><i class="fa-solid fa-user-secret"></i>Keep polls anonymous and store only what you need.</li>
+							<li><i class="fa-solid fa-file-code"></i>Host static files so there is no server to maintain.</li>
+						</ul>
+						<aside class="notes">Link this to your cybersecurity teaching. Generated code can include outdated libraries or unsafe patterns. A habit of reading before running is the single most useful control.</aside>
+					</div>
+				</section>
+
+				<!-- 16 Sharing -->
+				<section data-background-color="#F5F5F5">
+					<div class="s">
+						<div class="head"><p class="eyebrow">Delivery</p><h2>Publish and present with confidence</h2></div>
+						<ul class="list">
+							<li><i class="fa-solid fa-tv"></i>Test on the actual projector or screen.</li>
+							<li><i class="fa-solid fa-file-pdf"></i>Export a PDF backup of every screen.</li>
+							<li><i class="fa-brands fa-usb"></i>Keep a copy of the file on your laptop and a USB drive.</li>
+							<li><i class="fa-solid fa-keyboard"></i>Check keyboard navigation before you start.</li>
+							<li><i class="fa-solid fa-link"></i>Share the link after the session.</li>
+						</ul>
+						<aside class="notes">Demonstrate publishing once on Netlify, GitHub Pages, or Vercel, whichever you prefer. Emphasize the backup plan: interactive does not mean fragile if you prepare.</aside>
+					</div>
+				</section>
+
+				<!-- 17 Lab two -->
+				<section data-background-color="#FF6B4A" data-state="coral">
+					<div class="s center onCoral">
+						<p class="eyebrow">Build lab two &nbsp;|&nbsp; 20 minutes</p>
+						<h1 style="font-size:60px">Add one interaction and test it</h1>
+						<ol class="list" style="list-style:none;padding:0;margin:0">
+							<li><i class="fa-solid fa-1" style="color:#1F2328"></i>Pick one pattern from the list.</li>
+							<li><i class="fa-solid fa-2" style="color:#1F2328"></i>Run the keyboard and contrast checks.</li>
+							<li><i class="fa-solid fa-3" style="color:#1F2328"></i>Publish a link or export a PDF backup.</li>
+						</ol>
+						<aside class="notes">Ask participants to swap with a neighbor for the last five minutes so someone else tries to break their presentation using only the keyboard.</aside>
+					</div>
+				</section>
+
+				<!-- 18 Pitfalls -->
+				<section data-background-color="#FFFFFF">
+					<div class="s">
+						<div class="head"><p class="eyebrow">Watch out</p><h2>Common pitfalls and fixes</h2></div>
+						<table>
+							<tr><th style="width:42%">Pitfall</th><th>Fix</th></tr>
+							<tr><td>Too many effects</td><td>Limit each screen to one interaction</td></tr>
+							<tr><td>Invented facts</td><td>Check every claim against a source</td></tr>
+							<tr><td>Fails on the projector</td><td>Test the room setup ahead of time</td></tr>
+							<tr><td>Overbuilt first draft</td><td>Start with six screens and grow</td></tr>
+						</table>
+						<aside class="notes">Invite participants to share which pitfall they hit during the labs. Real examples from the room are more memorable than a list.</aside>
+					</div>
+				</section>
+				
 				<section data-background="" data-background-size="contain" data-background="#fff" style="top: 0;">
 					<h1>Questions?</h1>
 				</section>
@@ -442,16 +646,22 @@
 			});
 
 			var agendaChoices = document.querySelectorAll('.agenda-choice');
+			var agendaFeature = document.querySelector('.agenda-feature-title');
+			function showDescription(choice) {
+				agendaFeature.textContent = choice.dataset.description;
+			}
+			showDescription(document.querySelector('.agenda-choice[aria-pressed="true"]'));
 			agendaChoices.forEach(function(choice) {
 				choice.addEventListener('click', function() {
 					agendaChoices.forEach(function(item) { item.setAttribute('aria-pressed', 'false'); });
 					choice.setAttribute('aria-pressed', 'true');
-					document.querySelector('.agenda-feature-title').textContent = choice.querySelector('.agenda-choice-title').textContent;
+					showDescription(choice);
 				});
 				choice.addEventListener('keydown', function(event) {
 					if (event.key === ' ' || event.key === 'Enter') event.stopPropagation();
 				});
 			});
 		</script>
+		<script src="js/interactive-slides.js"></script>
 	</body>
 </html>
