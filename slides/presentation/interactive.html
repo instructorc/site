@@ -268,7 +268,7 @@
 				align-items: center;
 				width: 100%;
 				min-width: 0;
-				min-height: 76px;
+				min-height: 82px;
 				padding: 12px 14px;
 				border: 1px solid #d6dfdb;
 				border-radius: 6px;
@@ -282,7 +282,7 @@
 			.agenda-choice:hover, .agenda-choice[aria-pressed='true'] { transform: translateX(-8px); border-color: #458c79; background: #eaf5ef; }
 			.agenda-choice:focus-visible { outline: 3px solid #d34b3f; outline-offset: 3px; }
 			.agenda-choice-number { color: #d34b3f; font-size: 15px; font-weight: 800; }
-			.agenda-choice-title { min-width: 0; font-size: 10px; font-weight: 700; line-height: 1.25; overflow-wrap: anywhere; }
+			.agenda-choice-title { min-width: 0; font-size: 17px; font-weight: 700; line-height: 1.25; overflow-wrap: normal; }
 			.agenda-choice-time { color: #427666; font-size: 15px; font-weight: 800; text-align: right; white-space: nowrap; }
 			.agenda-slide.present .agenda-choice { animation: agenda-enter 450ms both; }
 			.agenda-slide.present .agenda-choice:nth-child(2) { animation-delay: 80ms; }
@@ -309,18 +309,18 @@
 					<div class="agenda-layout">
 						<div class="agenda-intro">
 							<span class="agenda-kicker">The plan</span>
-							<h2>Agenda<span style="color: #d34b3f;">.</span></h2>
-							<p class="agenda-subtitle">Ninety minutes,<br>two build labs.</p>
+							<h2 style="font-size: 72px;">Agenda<span style="color: #d34b3f;">.</span></h2>
+							<!-- <p class="agenda-subtitle">Ninety minutes,<br>two build labs.</p> -->
 							<div class="agenda-feature" aria-live="polite">
 								<span class="agenda-feature-label">Selected topic</span>
-								<span class="agenda-feature-title">Why presentations are changing</span>
+								<span class="agenda-feature-title">Why slide decks are changing</span>
 							</div>
 						</div>
-						<div class="agenda-list" aria-label="Agenda topics">
-							<button class="agenda-choice" type="button" aria-pressed="true"><span class="agenda-choice-number">01</span><span class="agenda-choice-title">Why presentations are changing</span><span class="agenda-choice-time">10 min</span></button>
-							<button class="agenda-choice" type="button" aria-pressed="false"><span class="agenda-choice-number">02</span><span class="agenda-choice-title">Vibe coding and the toolkit</span><span class="agenda-choice-time">15 min</span></button>
-							<button class="agenda-choice" type="button" aria-pressed="false"><span class="agenda-choice-number">03</span><span class="agenda-choice-title">Prompting and building an interactive presentation</span><span class="agenda-choice-time">25 min</span></button>
-							<button class="agenda-choice" type="button" aria-pressed="false"><span class="agenda-choice-number">04</span><span class="agenda-choice-title">Interaction, accessibility, security, and publishing</span><span class="agenda-choice-time">15 min</span></button>
+						<div class="agenda-list" style="width: 500px" aria-label="Agenda topics">
+							<button class="agenda-choice" type="button" aria-pressed="true"><span class="agenda-choice-number">01</span><span class="agenda-choice-title" style="margin-left: 30px; font-size: 30px;">Why slide decks are changing</span><span class="agenda-choice-time">10 min</span></button>
+							<button class="agenda-choice" type="button" aria-pressed="false"><span class="agenda-choice-number">02</span><span class="agenda-choice-title" style="margin-left: 30px; font-size: 30px;">Vibe coding and the toolkit</span><span class="agenda-choice-time">15 min</span></button>
+							<button class="agenda-choice" type="button" aria-pressed="false"><span class="agenda-choice-number">03</span><span class="agenda-choice-title" style="margin-left: 30px; font-size: 30px;">Prompting and building</span><span class="agenda-choice-time">30 min</span></button>
+							<button class="agenda-choice" type="button" aria-pressed="false"><span class="agenda-choice-number">04</span><span class="agenda-choice-title" style="margin-left: 30px; font-size: 30px;">Interaction, access, security, and publishing</span><span class="agenda-choice-time">15 min</span></button>
 						</div>
 					</div>
 				</section>
